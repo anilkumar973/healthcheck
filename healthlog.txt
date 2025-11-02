@@ -1,0 +1,40 @@
+==================== HEALTH CHECK REPORT ====================
+Timestamp: 2025-11-02 10:33:03
+--------------------------------------------------------------
+System Date & Time: Sun Nov  2 10:33:03 UTC 2025
+--------------------------------------------------------------
+System Uptime: 0 hours 0 minutes
+--------------------------------------------------------------
+Memory Usage (MB):
+Total: 3854 MB
+Used: 485 MB
+Free: 3369 MB
+--------------------------------------------------------------
+CPU Load (1, 5, 15 min): 0.08 0.02 0.01
+--------------------------------------------------------------
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.9G     0  1.9G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            1.9G  4.0K  1.9G   1% /mnt/wsl
+drivers         238G   66G  173G  28% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.3G  955G   1% /
+none            1.9G   72K  1.9G   1% /mnt/wslg
+none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
+rootfs          1.9G  2.7M  1.9G   1% /init
+none            1.9G  512K  1.9G   1% /run
+none            1.9G     0  1.9G   0% /run/lock
+none            1.9G     0  1.9G   0% /run/shm
+none            1.9G   64K  1.9G   1% /mnt/wslg/versions.txt
+none            1.9G   64K  1.9G   1% /mnt/wslg/doc
+C:\             238G   66G  173G  28% /mnt/c
+tmpfs           386M   20K  386M   1% /run/user/1000
+
+--------------------------------------------------------------
+
+Service Status:
+SSH: Not Running 
+Nginx: Not Running 
+--------------------------------------------------------------
+
+Top 5 Memory Consuming Processes:
